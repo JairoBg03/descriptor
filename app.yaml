@@ -1,13 +1,4 @@
-runtime: php72
-api_version: 1
-handlers:
-- url: /
-  script: index.php
-# Serve images as static resources.
-- url: /(.+\.(gif|png|jpg))$
-  static_files: \1
-  upload: .+\.(gif|png|jpg)$
- 
-# Serve php scripts.
-- url: /(.+\.php)$
-  script: \1
+# Google App Engine: PHP 8.3
+# Punto de entrada: api/index.php
+runtime: php83
+entrypoint: serve api/index.php
